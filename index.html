@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white shadow-lg rounded-lg flex w-[900px] overflow-hidden">
+      <div class="p-10">
+        <h1 class="text-3xl font-bold mb-8">Buat Akun Baru</h1>
+
+        <!-- nama -->
+        <form class="space-y-6">
+          <input
+            type="text"
+            placeholder="Nama Pengguna"
+            class="w-full px-4 py-2 border rounded-lg"
+          />
+          <!-- email -->
+          <input
+            type="email"
+            placeholder="Alamat Email"
+            class="w-full px-4 py-2 border rounded-lg"
+          />
+          <!-- pw -->
+          <div class="relative">
+            <input
+              id="password"
+              type="password"
+              placeholder="Kata Sandi"
+              class="w-full px-4 py-2 border rounded-lg"
+            />
+
+            <button
+              type="button"
+              onclick="togglePassword()"
+              class="absolute right-5 top-1/2 -translate-y-1/2 text-gray-500"
+            >
+              <i id="eyeIcon" class="fa-solid fa-eye"></i>
+            </button>
+          </div>
+
+          <button class="w-full bg-gray-800 text-white py-2 rounded-lg">
+            Daftar
+          </button>
+        </form>
+
+        <div class="flex items-center my-6">
+          <div class="flex-grow h-px bg-gray-300"></div>
+          <span class="px-2 text-sm text-gray-500">Atau Masuk Dengan</span>
+          <div class="flex-grow h-px bg-gray-300"></div>
+        </div>
+
+        <div class="flex justify-center gap-4">
+          <button
+            class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-700 hover:bg-gray-200"
+          >
+            <i class="fa-brands fa-apple text-lg"></i>
+            <a href="#"></a>
+          </button>
+          <button
+            class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-700 hover:bg-gray-200"
+          >
+            <i class="fa-brands fa-google text-lg"></i>
+            <a href="#"></a>
+          </button>
+          <button
+            class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-700 hover:bg-gray-200"
+          >
+            <i class="fa-brands fa-facebook-f text-lg"></i>
+            <a href="#"></a>
+          </button>
+        </div>
+
+        <p class="text-center text-sm text-gray-500 mt-6">
+          Sudah Memiliki Akun? Login
+        </p>
+      </div>
+
+      <div class="w-1/2 bg-[#bfb8b0] flex items-center justify-center">
+        <div class="text-center">
+          <img src="assets/72e9277a-1c3f-47d5-9500-7591c762468f 3.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
